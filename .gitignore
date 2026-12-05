@@ -1,0 +1,157 @@
+## ── .NET / C# ─────────────────────────────────────────────────────────────
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/repositories.config
+
+# NuGet package lock files
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# MSBuild & Roslyn
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+_ReSharper*/
+*.DotSettings.user
+.vs/
+.idea/
+*.rsuser
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# Test results
+TestResults/
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage*/
+reports/
+
+# Publish output
+publish/
+**/publish/
+
+# Runtime / crash files
+*.stackdump
+[Tt]humbs.db
+*.DS_Store
+
+## ── ASP.NET Core ──────────────────────────────────────────────────────────
+
+# User secrets (never commit these)
+**/secrets.json
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/appsettings.*.local.json
+
+# Static web assets manifest
+**/staticwebassets.build.json
+
+## ── Entity Framework / Migrations ─────────────────────────────────────────
+
+# EF migrations snapshot (keep if using EF, remove line if not)
+# **/Migrations/
+
+## ── Docker ────────────────────────────────────────────────────────────────
+
+.dockerignore
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+
+## ── Environment / Secrets ────────────────────────────────────────────────
+
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+*.pem
+*.cer
+*.crt
+
+## ── Logs ─────────────────────────────────────────────────────────────────
+
+*.log
+*.log.*
+nlog.config.bak
+
+## ── OS generated ─────────────────────────────────────────────────────────
+
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+## ── CI / CD ──────────────────────────────────────────────────────────────
+
+# Keep workflow files tracked
+!.github/
+
+## ── Database ─────────────────────────────────────────────────────────────
+
+*.sqlite
+*.sqlite3
+*.db
+*.mdf
+*.ldf
+*.ndf
+
+## ── Misc ─────────────────────────────────────────────────────────────────
+
+# JetBrains Rider temp
+.idea/
+
+# Windows shortcut files
+*.lnk
+*.sql
+/taskfile.md
+/db/schema.sql
+/documents/*.*
+*.md
+
+/NuGet.Config
+!/src/MyDebit.PaynetGateway/Certificates/*.*
+!/src/MyDebit.PaynetHostSimulatorv2/Certificates/*.*
+
+# ...but the two negations above re-admit private keys that *.key/*.p12/*.pfx had ignored,
+# and the Dockerfile copies these directories wholesale into the image. Public certificates
+# belong in git; the keys that go with them are delivered as k8s Secrets at runtime.
+/src/MyDebit.PaynetGateway/Certificates/*.key
+/src/MyDebit.PaynetGateway/Certificates/*.p12
+/src/MyDebit.PaynetGateway/Certificates/*.pfx
+/src/MyDebit.PaynetHostSimulatorv2/Certificates/*.key
+/src/MyDebit.PaynetHostSimulatorv2/Certificates/*.p12
+/src/MyDebit.PaynetHostSimulatorv2/Certificates/*.pfx

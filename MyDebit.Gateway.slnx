@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyDebit.Api/MyDebit.Api.csproj" />
+    <Project Path="src/MyDebit.Application/MyDebit.Application.csproj" />
+    <Project Path="src/MyDebit.Contracts/MyDebit.Contracts.csproj" />
+    <Project Path="src/MyDebit.Domain/MyDebit.Domain.csproj" />
+    <Project Path="src/MyDebit.Infrastructure/MyDebit.Infrastructure.csproj" />
+    <Project Path="src/MyDebit.ISO8583/MyDebit.ISO8583.csproj" />
+    <Project Path="src/MyDebit.MerchantSimulator/MyDebit.MerchantSimulator.csproj" />
+    <Project Path="src/MyDebit.PaynetGateway/MyDebit.PaynetGateway.csproj" />
+    <Project Path="src/MyDebit.PaynetIso8583/MyDebit.PaynetIso8583.csproj" />
+    <Project Path="src/MyDebit.Worker/MyDebit.Worker.csproj" />
+  </Folder>
+</Solution>
